@@ -59,14 +59,14 @@ My personal findings regarding the active activity task in Lab 4 of VULNERABILIT
 - **Defensive Observations:** While basic input validation and security headers (`X-Content-Type-Options`, `X-Frame-Options`) were present, fundamental backend flaws like raw SQL string concatenation and unauthenticated directory indexing highlight the critical need for parameterized queries, strict input sanitization, and proper access control lists (ACLs).
 
 ### Finding 1: SQL Injection (Authentication Bypass)
-![SQL Injection Evidence](images/sqli.png)
+![SQL Injection Evidence](images/sqli.png.jpeg)
 
 ### Finding 2: Sensitive Data Exposure (Exposed FTP Directory)
-![Sensitive Data Exposure Evidence](images/ftp-exposure.png)
+![Sensitive Data Exposure Evidence](images/ftp-exposure.png.jpeg)
 
 ### Finding 3: Cross-Site Scripting (XSS)
-![XSS Evidence](images/xss.png)
+![XSS Evidence](images/xss.png.jpeg)
 
 ### Network Reconnaissance & Host Setup
-![Kali IP Address](images/kali-ip.png)
-![Nmap Scan](images/nmap-scan.png)
+![Kali IP Address](images/kali-ip.png.jpeg)
+![Nmap Scan](images/nmap-scan.png.jpeg)
